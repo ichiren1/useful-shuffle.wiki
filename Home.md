@@ -8,6 +8,7 @@ Welcome to the useful-shuffle wiki!
 
 ```
 $ git clone git@github.com:ichiren1/useful-shuffle.git
+$ cd useful-shuffle
 $ docker-compose build
 $ docker-compose up -d
 $ docker-compose exec spring rails db:create
